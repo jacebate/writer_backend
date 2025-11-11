@@ -2,8 +2,8 @@ const express = require('express');
 const router = express.Router();
 
 // Simple authentication (replace with proper auth in production)
-const ADMIN_USERNAME = process.env.ADMIN_USERNAME || 'admin';
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'password123';
+const ADMIN_USERNAME = process.env.ADMIN_USERNAME || 'biggiewareku';
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || '@Faded2002369';
 
 // Login endpoint
 router.post('/login', (req, res) => {
